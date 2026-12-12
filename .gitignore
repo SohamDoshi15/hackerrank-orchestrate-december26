@@ -1,0 +1,17 @@
+# Secrets & environment
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local shadow artifacts & generated submission files
+code/evaluation/shadow_artifacts/
+output.csv
+*.zip
+log.txt
+agent-trace/
+submission-stage/
